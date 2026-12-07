@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bryggerkursus – American Pale Ale</title>
+<meta name="description" content="Bryggerkursus fra Nakskov Håndbryg: frisk American Pale Ale humlet med Mosaic.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* VOICE: varm, kort og stolt, som en håndskrevet flaskeetiket
+   IDEA: siden opfører sig som en etiket/smagekort, der hænger om flaskehalsen
+   PICTURE: glas med gylden pale ale, Mosaic-humle og appelsinskal omkring
+   COLOUR and TYPE: mahogni (øllets egen 34 EBC) dominerer, skumcreme som støtte, kanelrød accent; DM Serif Display + Figtree
+   LAYOUT: navn og glas øverst, faktarække, beskrivelse, servering, fod med bryggeri */
+:root{color-scheme:dark;--bg:#2a120b;--bg2:#3a1a10;--foam:#f6e8cf;--ink:#f6e8cf;--soft:#d9bf9c;--acc:#e0533a;--line:#5a2c1b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,64px) max(5vw,18px)}
+.wrap{max-width:760px;margin:0 auto}
+header.band{background:radial-gradient(120% 80% at 50% 0%,#5b2715 0%,var(--bg) 70%);padding-bottom:12px}
+.logo{display:block;width:min(240px,62vw);margin:0 0 22px}.logo img{display:block;width:100%;height:auto}
+.brew{color:var(--soft);font-weight:600;font-size:15px;margin:0 0 6px}
+h1{font:400 clamp(38px,9vw,60px)/1.03 "DM Serif Display",Georgia,serif;margin:0;text-wrap:balance}
+.style{font-size:19px;color:var(--soft);margin:10px 0 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;margin-top:18px}
+.hero svg{width:min(100%,420px);height:auto;display:block}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0}
+.facts div{background:var(--bg2);padding:14px 10px;text-align:center}
+.facts dt{font-size:13px;color:var(--soft)}
+.facts dd{margin:2px 0 0;font:400 clamp(24px,5vw,32px)/1.1 "DM Serif Display",Georgia,serif;white-space:nowrap}
+.note{font-size:14px;color:var(--soft);margin:10px 2px 0}
+h2{font:400 28px/1.15 "DM Serif Display",Georgia,serif;margin:0 0 10px}
+p{margin:0 0 14px}
+.spices{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:4px 0 0}
+.spices li{border:1px solid var(--line);background:var(--bg2);border-radius:999px;padding:6px 14px;font-size:15px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--soft);width:38%;padding-right:12px}
+.serve{background:var(--foam);color:#2a120b}
+.serve h2{color:#2a120b}
+.serve .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.serve b{display:block;font:400 26px/1.1 "DM Serif Display",Georgia,serif;white-space:nowrap}
+.serve span{font-size:15px}
+footer{color:var(--soft);font-size:14px;text-align:center}
+footer a{color:var(--foam)}
+.bubble{animation:rise 5s linear infinite}
+@keyframes rise{from{transform:translateY(0);opacity:.0}15%{opacity:.8}to{transform:translateY(-120px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.bubble{animation:none;opacity:.5}}
+@media(max-width:600px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.serve .grid{grid-template-columns:minmax(0,1fr)}td:first-child{width:42%}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <a class="logo" href="../"><img src="../logo.png" alt="Nakskov Håndbryg, anno 2022" width="707" height="351"></a>
+  <p class="brew">Fra bryggerkurset i Silkeborg</p>
+  <h1>Bryggerkursus</h1>
+  <p class="style">American Pale Ale med Mosaic</p>
+  <div class="hero" aria-hidden="true">
+   <svg viewBox="0 0 420 330" role="img">
+    <defs>
+     <linearGradient id="beer" x1="0" x2="1"><stop offset="0" stop-color="#c07a12"/><stop offset=".45" stop-color="#f0b43a"/><stop offset=".6" stop-color="#f7c95a"/><stop offset="1" stop-color="#b36d0e"/></linearGradient>
+     <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".3" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient>
+     <radialGradient id="peel" cx=".4" cy=".35"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#e06d10"/></radialGradient>
+     <radialGradient id="hop" cx=".35" cy=".3"><stop offset="0" stop-color="#b6e07a"/><stop offset="1" stop-color="#5f9a35"/></radialGradient>
+     <radialGradient id="jun" cx=".35" cy=".3"><stop offset="0" stop-color="#5b6a9a"/><stop offset="1" stop-color="#1d2340"/></radialGradient>
+     <radialGradient id="pep" cx=".35" cy=".3"><stop offset="0" stop-color="#ff8a8a"/><stop offset="1" stop-color="#b8243a"/></radialGradient>
+     <radialGradient id="cor" cx=".35" cy=".3"><stop offset="0" stop-color="#ecd49a"/><stop offset="1" stop-color="#a2803f"/></radialGradient>
+     <clipPath id="bowl"><path d="M138 70 C134 150 150 205 210 212 C270 205 286 150 282 70Z"/></clipPath>
+    </defs>
+    <ellipse cx="210" cy="312" rx="150" ry="12" fill="#000" opacity=".35"/>
+    <!-- glas: kalk -->
+    <g clip-path="url(#bowl)">
+     <rect x="130" y="60" width="160" height="160" fill="url(#beer)"/>
+     <circle class="bubble" cx="190" cy="200" r="2" fill="#fff6d8"/>
+     <circle class="bubble" cx="226" cy="205" r="1.6" fill="#fff6d8" style="animation-delay:1.6s"/>
+     <circle class="bubble" cx="208" cy="208" r="1.8" fill="#fff6d8" style="animation-delay:3.1s"/>
+     <path d="M130 60 H290 V92 C260 100 240 88 210 96 C180 104 160 90 130 98Z" fill="#f6e8cf"/>
+     <path d="M130 92 C160 86 180 100 210 92 C240 84 260 96 290 88 V98 C260 106 240 94 210 102 C180 110 160 96 130 104Z" fill="#e3cfa8"/>
+    </g>
+    <path d="M150 52 C150 52 160 36 182 42 C192 26 222 26 232 40 C252 32 272 44 270 58 C286 60 284 74 270 74 H150 C134 74 134 56 150 52Z" fill="#f6e8cf"/>
+    <path d="M138 70 C134 150 150 205 210 212 C270 205 286 150 282 70" fill="url(#glass)" stroke="#f6e8cf" stroke-opacity=".5" stroke-width="2.5"/>
+    <path d="M158 90 C156 140 166 180 192 198" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M204 212 C204 240 202 262 196 286 H224 C218 262 216 240 216 212Z" fill="#f6e8cf" fill-opacity=".22" stroke="#f6e8cf" stroke-opacity=".45" stroke-width="2"/>
+    <ellipse cx="210" cy="292" rx="52" ry="9" fill="#f6e8cf" fill-opacity=".22" stroke="#f6e8cf" stroke-opacity=".45" stroke-width="2"/>
+    <!-- humlekogler (Mosaic) -->
+    <g transform="translate(78 250) rotate(-22)"><g fill="url(#hop)" stroke="#2f5a1c" stroke-width="1.5"><ellipse cx="0" cy="-16" rx="9" ry="11"/><ellipse cx="-9" cy="-4" rx="9" ry="11"/><ellipse cx="9" cy="-4" rx="9" ry="11"/><ellipse cx="0" cy="6" rx="9" ry="11"/><ellipse cx="-7" cy="16" rx="8" ry="10"/><ellipse cx="7" cy="16" rx="8" ry="10"/><ellipse cx="0" cy="26" rx="7" ry="9"/></g><path d="M0 -26 C2 -36 10 -40 16 -40" fill="none" stroke="#3d6b22" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(118 278) rotate(18) scale(.8)"><g fill="url(#hop)" stroke="#2f5a1c" stroke-width="1.5"><ellipse cx="0" cy="-16" rx="9" ry="11"/><ellipse cx="-9" cy="-4" rx="9" ry="11"/><ellipse cx="9" cy="-4" rx="9" ry="11"/><ellipse cx="0" cy="6" rx="9" ry="11"/><ellipse cx="-7" cy="16" rx="8" ry="10"/><ellipse cx="7" cy="16" rx="8" ry="10"/><ellipse cx="0" cy="26" rx="7" ry="9"/></g><path d="M0 -26 C2 -36 10 -40 16 -40" fill="none" stroke="#3d6b22" stroke-width="3" stroke-linecap="round"/></g>
+    <g transform="translate(340 254) rotate(20)"><g fill="url(#hop)" stroke="#2f5a1c" stroke-width="1.5"><ellipse cx="0" cy="-16" rx="9" ry="11"/><ellipse cx="-9" cy="-4" rx="9" ry="11"/><ellipse cx="9" cy="-4" rx="9" ry="11"/><ellipse cx="0" cy="6" rx="9" ry="11"/><ellipse cx="-7" cy="16" rx="8" ry="10"/><ellipse cx="7" cy="16" rx="8" ry="10"/><ellipse cx="0" cy="26" rx="7" ry="9"/></g><path d="M0 -26 C2 -36 10 -40 16 -40" fill="none" stroke="#3d6b22" stroke-width="3" stroke-linecap="round"/></g>
+    <path d="M92 214 C70 200 52 206 40 222 C60 226 78 224 92 214Z" fill="#5f9a35"/>
+    <path d="M330 214 C352 198 372 204 384 220 C364 226 346 224 330 214Z" fill="#5f9a35"/>
+    <!-- appelsinskal -->
+    <g transform="translate(300 296) rotate(8)"><path d="M-30 0 C-22 -20 22 -20 30 0 C22 -9 -22 -9 -30 0Z" fill="url(#peel)"/></g>
+    <!-- maltkorn -->
+    <g fill="url(#cor)"><ellipse cx="150" cy="302" rx="6" ry="3.5" transform="rotate(-20 150 302)"/><ellipse cx="268" cy="304" rx="6" ry="3.5" transform="rotate(25 268 304)"/><ellipse cx="380" cy="294" rx="6" ry="3.5"/><ellipse cx="46" cy="294" rx="6" ry="3.5" transform="rotate(40 46 294)"/></g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<section class="band" style="padding-top:8px">
+ <div class="wrap">
+  <dl class="facts">
+   <div><dt>Alkohol</dt><dd>ca. 5 %</dd></div>
+   <div><dt>Bitterhed</dt><dd>36 IBU</dd></div>
+   <div><dt>Farve</dt><dd>10 EBC</dd></div>
+   <div><dt>Humle</dt><dd>Mosaic</dd></div>
+  </dl>
+  <p class="note">OG 1,049 · FG 1,011 (opskriftens mål)</p>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Om øllet</h2>
+  <p>Opskriften har vi med fra vores bryggerkursus i Silkeborg, og den er blevet en af vores faste. En lys, gylden og let drikkelig American Pale Ale, hvor al humlen er Mosaic. Den giver dufte af tropisk frugt, bær og citrus, mens et let maltfundament af pilsner- og wienermalt holder det hele i balance.</p>
+  <p>Gæren er Verdant IPA, som giver en blød og frugtig karakter, og en smule sød appelsinskal i kogningen trækker citrusnoterne frem.</p>
+  <ul class="spices"><li>Mosaic</li><li>Sød appelsinskal</li><li>Verdant IPA-gær</li></ul>
+ </div>
+</section>
+
+<section class="band" style="padding-top:0">
+ <div class="wrap">
+  <h2>Bryggets data</h2>
+  <table>
+   <tr><td>Stil</td><td>American Pale Ale</td></tr>
+   <tr><td>Malt</td><td>Vienna, Pilsen 2-row, Cara Blond (Château)</td></tr>
+   <tr><td>Humle</td><td>Mosaic: 30 og 10 min i kog samt aromatilsætning</td></tr>
+   <tr><td>Gær</td><td>LalBrew Verdant IPA</td></tr>
+   <tr><td>Mæskning</td><td>65 °C i 60 min, udmæskning 78 °C</td></tr>
+   <tr><td>Kog</td><td>30 min</td></tr>
+   <tr><td>Gæring</td><td>18 °C i 4 dage, 21 °C i 10 dage, koldcrash ved 1 °C</td></tr>
+   <tr><td>Grundlag</td><td>Opskrift fra bryggerkursus i Silkeborg, ca. 26 L</td></tr>
+   <tr><td>Allergener</td><td>Indeholder gluten (byg)</td></tr>
+  </table>
+ </div>
+</section>
+
+<section class="band serve">
+ <div class="wrap">
+  <h2>Sådan nydes den</h2>
+  <div class="grid">
+   <div><b>6–8 °C</b><span>Kold nok til at være frisk, varm nok til at humlen dufter.</span></div>
+   <div><b>Pint eller teku</b><span>Et glas med plads til duften fra Mosaic-humlen.</span></div>
+   <div><b>Til grillen</b><span>Burger, grillet kylling, tacos og krydret asiatisk mad.</span></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <p>Hjemmebrygget af Nakskov Håndbryg · Ikke til salg<br>Drik med omtanke.</p>
+ <p><a href="../">Se alle bryg</a> · <a href="../om/">Om Nakskov Håndbryg</a></p>
+</footer>
+</body>
+</html>
